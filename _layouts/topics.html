@@ -13,7 +13,9 @@ layout: default
 
   <section class="topics">
     {%- for topic in site.data.topics %}
-    {%- assign n = lang_posts | where: 'topic', topic.id | size %}
+    {%- assign n_main = lang_posts | where: 'topic', topic.id | size %}
+    {%- assign n_extra = lang_posts | where: 'extra_topics', topic.id | size %}
+    {%- assign n = n_main | plus: n_extra %}
     <article class="topic">
       <span class="ico ico-{{ topic.icon }}" aria-hidden="true"></span>
       <span class="category-number">{{ topic.label[lang] }}</span>

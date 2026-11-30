@@ -4,7 +4,10 @@ layout: default
 {%- assign lang = page.lang -%}
 {%- assign t = site.data.i18n[lang] -%}
 {%- assign topic = site.data.topics | where: 'id', page.topic | first -%}
-{%- assign posts = site.posts | where: 'lang', lang | where: 'topic', page.topic -%}
+{%- assign lang_posts = site.posts | where: 'lang', lang -%}
+{%- assign posts_main = lang_posts | where: 'topic', page.topic -%}
+{%- assign posts_extra = lang_posts | where: 'extra_topics', page.topic -%}
+{%- assign posts = posts_main | concat: posts_extra | sort: 'date' | reverse -%}
 
 <main class="container">
   <span class="eyebrow">{{ topic.label[lang] }}</span>

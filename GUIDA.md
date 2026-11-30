@@ -27,6 +27,7 @@ Questa guida spiega come pubblicare articoli e come modificare il sito **senza u
 | `title` | Titolo dell'articolo | sì |
 | `description` | Breve riassunto, mostrato nella scheda e su Google | consigliato |
 | `topic` | Argomento: `solar-system`, `exoplanetary-science`, `milky-way`, `extragalactic-astrophysics`, `cosmology`, `special-features` | consigliato |
+| `extra_topics` | Argomenti aggiuntivi in cui far comparire l'articolo, tra parentesi quadre: `[special-features]`. L'etichetta sopra il titolo resta quella di `topic` | no |
 | `tags` | Parole chiave tra parentesi quadre, separate da virgola: `[cosmologia, materia oscura]` | consigliato |
 | `ref` | Nome che collega la versione italiana e quella inglese dello stesso articolo (vedi sotto) | solo se tradotto |
 | `image` | Immagine di copertina, per esempio `/assets/img/posts/orione.jpg` | no |
