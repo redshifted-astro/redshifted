@@ -59,12 +59,12 @@ Questi 26, però, non sono tutti i buchi neri dormienti che esistono: sono quell
 
 <figure class="post-fig">
 <img src="/assets/img/posts/gaia-bh-mappa.jpg" alt="Mappa della Via Lattea vista di faccia, con il bulge luminoso al centro e i bracci a spirale; in basso, poco sotto il centro, un gruppo di piccoli cerchi: gialli per i tre buchi neri già noti, bianchi per i 23 nuovi" loading="lazy">
-<figcaption>La Via Lattea vista di faccia con le posizioni dei 26 buchi neri dormienti di Gaia: in giallo i tre già noti, in bianco i 23 nuovi; in arancione il Sole. Crediti: ESA/Gaia/DPAC, S. Faes, P. Panuzzo, J. Sahlmann; Via Lattea di sfondo: ESA/Gaia/DPAC, S. Payne-Wardenaar. CC BY-SA 3.0 IGO.</figcaption>
+<figcaption>La Via Lattea vista di faccia con le posizioni dei 26 buchi neri dormienti di Gaia: in giallo i tre già noti, in bianco i 23 nuovi. Crediti: ESA/Gaia/DPAC, S. Faes, P. Panuzzo, J. Sahlmann; Via Lattea di sfondo: ESA/Gaia/DPAC, S. Payne-Wardenaar. CC BY-SA 3.0 IGO.</figcaption>
 </figure>
 
 ## Gaia BH21: il mostro della porta accanto
 
-Gaia BH21 si trova a circa 200 parsec, cioè circa 650 anni luce. Con circa 10 masse solari, ha un orizzonte degli eventi largo circa 60 chilometri, meno della distanza tra Roma e il mare. Gli gira attorno una nana bianca di 0.37 masse solari, con una temperatura superficiale di circa 8600 K, così debole che Gaia la vede a malapena.
+Gaia BH21 si trova a circa 200 parsec, cioè circa 650 anni luce. Con circa 10 masse solari, ha un orizzonte degli eventi largo circa 60 chilometri, più del doppio della distanza tra Roma e il mare. Gli gira attorno una nana bianca di 0.37 masse solari, con una temperatura superficiale di circa 8600 K, così debole che Gaia la vede a malapena.
 
 Quella nana bianca racconta una storia violenta. Una massa così bassa, osservano gli autori, indica che in passato la stella ha perso materia a favore di qualcun altro: è stata spogliata, non si è spenta da sola. È anche un'anteprima del futuro. Secondo gli autori, la maggior parte delle binarie con un buco nero e una stella sotto le 8 masse solari finirà proprio così, con una nana bianca che orbita attorno al buio. Le nane bianche sono così fioche che possiamo vederle solo vicino a noi: sistemi come BH21 sono probabilmente molto più numerosi di quanto il campione suggerisca.
 
@@ -83,7 +83,7 @@ Gaia BH15 si trova a circa 2,76 kiloparsec, circa 9000 anni luce, nella direzion
 
 C'è una prova elegante che quel compagno è davvero buio. Una stella normale di 37 masse solari brillerebbe molto più della gigante.
 
-La gigante è povera di **metalli**, cioè degli elementi più pesanti dell'elio: circa venti volte meno del Sole! Il sistema percorre un'orbita **retrograda** attorno al centro della Galassia, in senso opposto al disco, scendendo fino a 0.3 kiloparsec dal centro. Gli autori ricordano che nelle regioni interne della Via Lattea esiste una popolazione di stelle povere di metalli con orbite simili, probabilmente i resti di una galassia satellite inglobata nei primi miliardi di anni e BH15 potrebbe essere uno di quei sopravvissuti, come Gaia BH3!! Per verificarlo servirà misurare con precisione l'abbondanza dei singoli elementi chimici nella sua stella, cosa che gli spettri attuali non permettono.
+La gigante è povera di **metalli**, cioè degli elementi più pesanti dell'elio: da circa venti a circa settanta volte meno del Sole, a seconda della misura! Il sistema percorre un'orbita **retrograda** attorno al centro della Galassia, in senso opposto al disco, scendendo fino a 0.3 kiloparsec dal centro. Gli autori ricordano che nelle regioni interne della Via Lattea esiste una popolazione di stelle povere di metalli con orbite simili, probabilmente i resti di una galassia satellite inglobata nei primi miliardi di anni e BH15 potrebbe essere uno di quei sopravvissuti, come Gaia BH3!! Per verificarlo servirà misurare con precisione l'abbondanza dei singoli elementi chimici nella sua stella, cosa che gli spettri attuali non permettono.
 
 <figure class="post-fig">
 <img src="/assets/img/posts/gaia-bh-confronto.jpg" alt="Confronto tra tre buchi neri stellari: Gaia BH15 (37,4 masse solari), Gaia BH3 (31,1 masse solari) e Cygnus X-1 (21,2 masse solari). Ciascuno è un disco nero con attorno anelli di luce distorta, un cerchio tratteggiato per l&#x27;orizzonte degli eventi e una scala di 500 km" loading="lazy">

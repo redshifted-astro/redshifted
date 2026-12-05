@@ -59,12 +59,12 @@ These 26, however, are not all the dormant black holes that exist: they are the 
 
 <figure class="post-fig">
 <img src="/assets/img/posts/gaia-bh-mappa.jpg" alt="Face-on map of the Milky Way, with the bright bulge at the centre and the spiral arms; below the centre, a cluster of small circles: yellow for the three already known black holes, white for the 23 new ones" loading="lazy">
-<figcaption>The Milky Way seen face-on, with the positions of Gaia’s 26 dormant black holes: in yellow the three already known, in white the 23 new ones; in orange the Sun. Credit: ESA/Gaia/DPAC, S. Faes, P. Panuzzo, J. Sahlmann; background Milky Way: ESA/Gaia/DPAC, S. Payne-Wardenaar. CC BY-SA 3.0 IGO.</figcaption>
+<figcaption>The Milky Way seen face-on, with the positions of Gaia’s 26 dormant black holes: in yellow the three already known, in white the 23 new ones. Credit: ESA/Gaia/DPAC, S. Faes, P. Panuzzo, J. Sahlmann; background Milky Way: ESA/Gaia/DPAC, S. Payne-Wardenaar. CC BY-SA 3.0 IGO.</figcaption>
 </figure>
 
 ## Gaia BH21: the monster next door
 
-Gaia BH21 lies about 200 parsecs away, that is, about 650 light-years. With about 10 solar masses, it has an event horizon about 60 kilometres across, less than the distance between Rome and the sea. Orbiting it is a white dwarf of 0.37 solar masses, with a surface temperature of about 8600 K, so faint that Gaia can barely see it.
+Gaia BH21 lies about 200 parsecs away, that is, about 650 light-years. With about 10 solar masses, it has an event horizon about 60 kilometres across, more than twice the distance between Rome and the sea. Orbiting it is a white dwarf of 0.37 solar masses, with a surface temperature of about 8600 K, so faint that Gaia can barely see it.
 
 That white dwarf tells a violent story. Such a low mass, the authors note, indicates that in the past the star lost matter to someone else: it was stripped, it did not fade away on its own. It is also a preview of the future. According to the authors, most binaries with a black hole and a star below 8 solar masses will end up exactly like this, with a white dwarf orbiting the darkness. White dwarfs are so faint that we can only see them close to us: systems like BH21 are probably far more numerous than the sample suggests.
 
@@ -83,7 +83,7 @@ Gaia BH15 lies about 2.76 kiloparsecs away, about 9000 light-years, in the direc
 
 There is elegant proof that the companion really is dark. An ordinary star of 37 solar masses would shine far more brightly than the giant.
 
-The giant is poor in **metals**, that is, in elements heavier than helium: about twenty times poorer than the Sun! The system follows a **retrograde** orbit around the centre of the Galaxy, in the opposite direction to the disc, coming as close as 0.3 kiloparsecs to the centre. The authors recall that in the inner regions of the Milky Way there is a population of metal-poor stars on similar orbits, probably the remains of a satellite galaxy swallowed in the first few billion years, and BH15 could be one of those survivors, like Gaia BH3!! To check this, the abundances of the individual chemical elements in its star will have to be measured precisely, something the current spectra do not allow.
+The giant is poor in **metals**, that is, in elements heavier than helium: from about twenty to about seventy times poorer than the Sun, depending on the measurement! The system follows a **retrograde** orbit around the centre of the Galaxy, in the opposite direction to the disc, coming as close as 0.3 kiloparsecs to the centre. The authors recall that in the inner regions of the Milky Way there is a population of metal-poor stars on similar orbits, probably the remains of a satellite galaxy swallowed in the first few billion years, and BH15 could be one of those survivors, like Gaia BH3!! To check this, the abundances of the individual chemical elements in its star will have to be measured precisely, something the current spectra do not allow.
 
 <figure class="post-fig">
 <img src="/assets/img/posts/gaia-bh-confronto.jpg" alt="Comparison of three stellar black holes: Gaia BH15 (37.4 solar masses), Gaia BH3 (31.1 solar masses) and Cygnus X-1 (21.2 solar masses). Each is a black disc ringed by distorted light, with a dashed circle for the event horizon and a 500 km scale bar" loading="lazy">
