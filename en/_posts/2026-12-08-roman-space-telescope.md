@@ -6,9 +6,9 @@ topic: special-features
 section: missions
 tags: ["Nancy Grace Roman Space Telescope", "dark energy", "dark matter", "exoplanets", "infrared", "Nancy Grace Roman", "Falcon Heavy", "second Lagrange point", "L2", "halo orbit", "primary mirror", "Wide Field Instrument", "near infrared", "redshift", "Coronagraph Instrument", "deformable mirrors", "baryon acoustic oscillations", "type Ia supernovae", "standard candles", "Hubble constant", "weak gravitational lensing", "strong gravitational lensing", "gravitational microlensing", "habitable zone", "rogue planets", "transit", "stellar streams", "High-Latitude Wide-Area Survey", "High-Latitude Time-Domain Survey", "Galactic Bulge Time-Domain Survey", "Roman eXtreme Deep Field"]
 ref: roman-space-telescope
-image: /assets/img/posts/roman-copertina.jpg
+image: /assets/img/posts/roman-copertina-en.jpg
 image_position: "center top"
-image_alt: "Retro sci-fi illustration of the Nancy Grace Roman Space Telescope with its large solar panel, surrounded by an orange glow; on the left a glowing cosmic web, on the right planets, one with rings, and the centre of the Milky Way; the title across the top"
+image_alt: "Retro sci-fi illustration of the Nancy Grace Roman Space Telescope with its large solar panel, surrounded by an orange glow; on the left a glowing cosmic web, on the right planets, one with rings, and the centre of the Milky Way; the title “Nancy Grace Roman – Inside NASA’s new telescope” across the top"
 image_caption: "Digital illustration created from an artist’s rendering of the Nancy Grace Roman Space Telescope (NASA). Artist’s impression, not to scale: the cosmic web, the exoplanets and the centre of the Milky Way are illustrative elements that recall the mission’s science goals. Concept and layout: Redshifted."
 ---
 
