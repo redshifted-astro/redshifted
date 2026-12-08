@@ -32,6 +32,7 @@ Questa guida spiega come pubblicare articoli e come modificare il sito **senza u
 | `ref` | Nome che collega la versione italiana e quella inglese dello stesso articolo (vedi sotto) | solo se tradotto |
 | `image` | Immagine di copertina, per esempio `/assets/img/posts/orione.jpg` | no |
 | `image_alt` | Descrizione dell'immagine (per chi non la vede) | no |
+| `image_position` | Quale parte dell'immagine tenere visibile quando viene ritagliata nel carosello e nelle schede: `center top` (parte alta, utile se il titolo è scritto nell'immagine), `center bottom`, `center center` (predefinito) | no |
 | `image_caption` | Didascalia sotto l'immagine | no |
 | `section` | `missions` per farlo comparire anche in *Missioni spaziali & Telescopi* (resta comunque nel Giornale) | no |
 | `math` | `true` per attivare le formule | no |
