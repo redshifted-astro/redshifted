@@ -6,8 +6,8 @@ topic: milky-way
 tags: ["Orion Nebula", "proplyds", "Herbig-Haro jets", "protostars", "HOPS 99", "brown dwarfs", "coronagraph", "spiral galaxy", "protoplanetary disks", "near infrared"]
 ref: roman-orion-nebula
 image: /assets/img/posts/orione-copertina.jpg
-image_position: "center top"
-image_alt: "Pulp-style illustration of the Orion Nebula: a blue and violet cavity wrapped in red and orange clouds of fire on a dark background; the title “Nebulosa di Orione” at upper left and “Il fuoco della creazione” at the bottom"
+image_position: "left center"
+image_alt: "Pulp-style illustration of the Orion Nebula: a blue and violet cavity at the centre, wrapped in orange and red clouds of fire on a dark background; the title “Nebulosa di Orione” at the left"
 image_caption: "Digital illustration based on the image of the Orion Nebula taken by the Roman telescope (NASA, STScI, Caltech/IPAC; image processing: Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)). Pulp-style artistic interpretation: shapes and colours have been reinterpreted and enhanced. Concept and layout: Redshifted."
 ---
 

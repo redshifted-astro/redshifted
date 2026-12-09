@@ -6,8 +6,8 @@ topic: milky-way
 tags: ["Nebulosa di Orione", "proplyd", "dischi protoplanetari", "getti di Herbig-Haro", "protostelle", "HOPS 99", "nane brune", "coronografo", "vicino infrarosso", "galassia a spirale"]
 ref: roman-orion-nebula
 image: /assets/img/posts/orione-copertina.jpg
-image_position: "center top"
-image_alt: "Illustrazione in stile pulp della Nebulosa di Orione: una cavità azzurra e viola avvolta da nubi di fuoco rosse e arancioni su fondo scuro; in alto a sinistra il titolo “Nebulosa di Orione”, in basso “Il fuoco della creazione”"
+image_position: "left center"
+image_alt: "Illustrazione in stile pulp della Nebulosa di Orione: una cavità azzurra e viola al centro, avvolta da nubi di fuoco arancioni e rosse su fondo scuro; a sinistra il titolo “Nebulosa di Orione”"
 image_caption: "Illustrazione digitale realizzata a partire dall’immagine della Nebulosa di Orione ripresa dal telescopio Roman (NASA, STScI, Caltech/IPAC; elaborazione delle immagini: Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)). Interpretazione artistica in stile pulp: forme e colori sono stati reinterpretati e accentuati. Ideazione e impaginazione: Redshifted."
 ---
 
