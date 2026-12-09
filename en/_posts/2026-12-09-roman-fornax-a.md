@@ -6,7 +6,7 @@ topic: extragalactic-astrophysics
 tags: ["Fornax A", "NGC 1316", "NGC 1317", "lenticular galaxy", "type Ia supernovae", "dwarf galaxy", "dark energy", "High-Latitude Wide-Area Survey", "Wide Field Instrument", "Roman Research Nexus", "merger"]
 ref: roman-fornax-a
 image: /assets/img/posts/fornax-copertina.jpg
-image_position: "center bottom"
+carousel_image: /assets/img/posts/fornax-carosello.jpg
 image_alt: "Pulp-style illustration of the galaxy Fornax A: a pale mass of shells and streams of stars that seem to melt, with six numbered regions; the title across the bottom reads “Fornax A – La galassia fantasma”"
 image_caption: "Digital illustration based on the image of the galaxy Fornax A taken by the Roman telescope (NASA, STScI, Caltech/IPAC). Pulp-style artistic interpretation: shapes and colours have been reinterpreted and enhanced, and positions are approximate. The numbers indicate the regions described in the text: 1) the background galaxies; 2) a dwarf galaxy; 3) the galaxy NGC 1317; 4) the supernovae; 5) Roman’s field of view; 6) the diffraction spikes. Concept and layout: Redshifted."
 ---

@@ -6,7 +6,7 @@ topic: extragalactic-astrophysics
 tags: ["Fornax A", "NGC 1316", "NGC 1317", "galassia lenticolare", "supernove di tipo Ia", "galassia nana", "energia oscura", "High-Latitude Wide-Area Survey", "Wide Field Instrument", "Roman Research Nexus", "fusione"]
 ref: roman-fornax-a
 image: /assets/img/posts/fornax-copertina.jpg
-image_position: "center bottom"
+carousel_image: /assets/img/posts/fornax-carosello.jpg
 image_alt: "Illustrazione in stile pulp della galassia Fornax A: una massa chiara di gusci e filamenti di stelle che sembrano sciogliersi, con sei regioni numerate; in basso il titolo “Fornax A – La galassia fantasma”"
 image_caption: "Illustrazione digitale realizzata a partire dall’immagine della galassia Fornax A ripresa dal telescopio Roman (NASA, STScI, Caltech/IPAC). Interpretazione artistica in stile pulp: forme e colori sono stati reinterpretati e accentuati, e le posizioni sono indicative. I numeri indicano le regioni descritte nel testo: 1) le galassie di sfondo; 2) una galassia nana; 3) la galassia NGC 1317; 4) le supernove; 5) il campo di vista di Roman; 6) i raggi di diffrazione. Ideazione e impaginazione: Redshifted."
 ---
