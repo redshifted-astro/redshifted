@@ -6,8 +6,8 @@ topic: milky-way
 tags: ["Sagittarius A*", "buco nero supermassiccio", "Galactic Bulge Time-Domain Survey", "microlente gravitazionale", "pianeti vagabondi", "transiti", "astrosismologia", "giganti rosse", "nebulose planetarie", "oggetti di Herbig-Haro"]
 ref: roman-galactic-center
 image: /assets/img/posts/centro-copertina.jpg
-image_position: "center top"
-image_alt: "Illustrazione in stile pulp del centro della Via Lattea: un mare di stelle arancioni e dorate attraversato da nubi di polvere scure e viola; in alto il titolo “Il Centro Galattico”, in basso “L'esercito del buio”"
+carousel_image: /assets/img/posts/centro-carosello.jpg
+image_alt: "Illustrazione in stile pulp del centro della Via Lattea: un mare di stelle arancioni e dorate attraversato da nubi di polvere viola e scure, sotto un cielo blu; al centro il titolo “Il Centro Galattico”"
 image_caption: "Illustrazione digitale realizzata a partire dal mosaico del centro della Via Lattea ripreso dal telescopio Roman (NASA, STScI, Caltech/IPAC; elaborazione delle immagini: Alyssa Pagan, Joseph DePasquale, Dario Fadda (STScI), Robert Hurt (Caltech/IPAC), Maxime Rizzo (NASA Goddard)). Interpretazione artistica in stile pulp: forme e colori sono stati reinterpretati e accentuati. Ideazione e impaginazione: Redshifted."
 ---
 

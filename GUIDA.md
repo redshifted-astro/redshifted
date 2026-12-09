@@ -33,6 +33,7 @@ Questa guida spiega come pubblicare articoli e come modificare il sito **senza u
 | `image` | Immagine di copertina, per esempio `/assets/img/posts/orione.jpg` | no |
 | `image_alt` | Descrizione dell'immagine (per chi non la vede) | no |
 | `image_position` | Quale parte dell'immagine tenere visibile quando viene ritagliata nel carosello e nelle schede: `center top` (parte alta, utile se il titolo è scritto nell'immagine), `center bottom`, `center center` (predefinito) | no |
+| `carousel_image` | Immagine diversa da usare solo nel carosello della Home e nelle schede degli elenchi (consigliato 16:9). Se manca, si usa `image` | no |
 | `image_caption` | Didascalia sotto l'immagine | no |
 | `section` | `missions` per farlo comparire anche in *Missioni spaziali & Telescopi* (resta comunque nel Giornale) | no |
 | `math` | `true` per attivare le formule | no |

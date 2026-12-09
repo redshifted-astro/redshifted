@@ -6,8 +6,9 @@
 {%- assign mins = words | divided_by: 200 | plus: 1 -%}
 <article class="card">
   <a class="card-media" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">
-    {%- if p.image %}
-    <img src="{% if p.image contains '://' %}{{ p.image }}{% else %}{{ p.image | relative_url }}{% endif %}" alt="" loading="lazy"{% if p.image_position %} style="object-position: {{ p.image_position | escape }}"{% endif %}>
+    {%- assign thumb = p.carousel_image | default: p.image %}
+    {%- if thumb %}
+    <img src="{% if thumb contains '://' %}{{ thumb }}{% else %}{{ thumb | relative_url }}{% endif %}" alt="" loading="lazy"{% if p.image_position %} style="object-position: {{ p.image_position | escape }}"{% endif %}>
     {%- else %}
     <span class="card-placeholder"><i class="fas fa-meteor" aria-hidden="true"></i></span>
     {%- endif %}

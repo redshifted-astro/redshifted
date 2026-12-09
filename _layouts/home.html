@@ -23,8 +23,9 @@ layout: default
       <article class="slide" role="group" aria-roledescription="slide">
         <a class="slide-link" href="{{ p.url | relative_url }}">
           <span class="slide-media">
-            {%- if p.image %}
-            <img src="{% if p.image contains '://' %}{{ p.image }}{% else %}{{ p.image | relative_url }}{% endif %}" alt="" {% unless forloop.first %}loading="lazy"{% endunless %}{% if p.image_position %} style="object-position: {{ p.image_position | escape }}"{% endif %}>
+            {%- assign thumb = p.carousel_image | default: p.image %}
+            {%- if thumb %}
+            <img src="{% if thumb contains '://' %}{{ thumb }}{% else %}{{ thumb | relative_url }}{% endif %}" alt="" {% unless forloop.first %}loading="lazy"{% endunless %}{% if p.image_position %} style="object-position: {{ p.image_position | escape }}"{% endif %}>
             {%- else %}
             <span class="slide-placeholder"><i class="fas fa-meteor" aria-hidden="true"></i></span>
             {%- endif %}

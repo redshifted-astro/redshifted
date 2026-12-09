@@ -6,8 +6,8 @@ topic: milky-way
 tags: ["Sagittarius A*", "supermassive black hole", "Galactic Bulge Time-Domain Survey", "microlensing", "rogue planets", "asteroseismology", "red giants", "planetary nebulae", "Herbig-Haro objects", "transit method"]
 ref: roman-galactic-center
 image: /assets/img/posts/centro-copertina.jpg
-image_position: "center top"
-image_alt: "Pulp-style illustration of the centre of the Milky Way: a sea of orange and golden stars crossed by dark and violet dust clouds; the title “Il Centro Galattico” across the top and “L'esercito del buio” at the bottom"
+carousel_image: /assets/img/posts/centro-carosello.jpg
+image_alt: "Pulp-style illustration of the centre of the Milky Way: a sea of orange and golden stars crossed by violet and dark dust clouds, under a blue sky; the title “Il Centro Galattico” at the centre"
 image_caption: "Digital illustration based on the mosaic of the centre of the Milky Way taken by the Roman telescope (NASA, STScI, Caltech/IPAC; image processing: Alyssa Pagan, Joseph DePasquale, Dario Fadda (STScI), Robert Hurt (Caltech/IPAC), Maxime Rizzo (NASA Goddard)). Pulp-style artistic interpretation: shapes and colours have been reinterpreted and enhanced. Concept and layout: Redshifted."
 ---
 
