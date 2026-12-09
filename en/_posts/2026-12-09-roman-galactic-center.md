@@ -7,7 +7,7 @@ tags: ["Sagittarius A*", "supermassive black hole", "Galactic Bulge Time-Domain 
 ref: roman-galactic-center
 image: /assets/img/posts/centro-copertina.jpg
 carousel_image: /assets/img/posts/centro-carosello.jpg
-image_alt: "Pulp-style illustration of the centre of the Milky Way: a sea of orange and golden stars crossed by violet and dark dust clouds, under a blue sky; the title “Il Centro Galattico” at the centre"
+image_alt: "Pulp-style poster of the centre of the Milky Way: a sea of orange and golden stars crossed by violet and dark dust clouds, under a blue sky; the title “Il Centro Galattico” at the top and the subtitle “L’Esercito del Buio” at the bottom"
 image_caption: "Digital illustration based on the mosaic of the centre of the Milky Way taken by the Roman telescope (NASA, STScI, Caltech/IPAC; image processing: Alyssa Pagan, Joseph DePasquale, Dario Fadda (STScI), Robert Hurt (Caltech/IPAC), Maxime Rizzo (NASA Goddard)). Pulp-style artistic interpretation: shapes and colours have been reinterpreted and enhanced. Concept and layout: Redshifted."
 ---
 
