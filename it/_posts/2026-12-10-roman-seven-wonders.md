@@ -6,8 +6,9 @@ topic: milky-way
 extra_topics: [solar-system, exoplanetary-science, extragalactic-astrophysics, cosmology]
 tags: ["Nancy Grace Roman Space Telescope", "sette meraviglie di Roman", "10 gigapixel", "energia oscura", "materia oscura", "survey"]
 ref: roman-seven-wonders
-image: /assets/img/posts/meraviglie-copertina.jpg
-image_alt: "Collage in stile pulp con sei strisce verticali e un disco al centro: una nebulosa azzurra e arancione, galassie a spirale, nubi di polvere, un disco blu diviso in spicchi, una nebulosa viola, una nebulosa di fuoco e galassie ellittiche"
+image: /assets/img/posts/meraviglie-copertina-it.jpg
+carousel_image: /assets/img/posts/meraviglie-carosello.jpg
+image_alt: "Locandina in stile pulp con il titolo “Le sette meraviglie di Roman” e il sottotitolo “Le prime immagini del nuovo telescopio spaziale della NASA” sopra un collage di nebulose e galassie"
 image_caption: "Illustrazione digitale realizzata a partire dal collage della NASA con le prime sette immagini del telescopio Roman (NASA). Interpretazione artistica in stile pulp: forme e colori sono stati reinterpretati e accentuati. Ideazione e impaginazione: Redshifted."
 ---
 

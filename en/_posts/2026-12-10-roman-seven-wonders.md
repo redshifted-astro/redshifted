@@ -6,8 +6,9 @@ topic: milky-way
 extra_topics: [solar-system, exoplanetary-science, extragalactic-astrophysics, cosmology]
 tags: ["Nancy Grace Roman Space Telescope", "seven wonders of Roman", "10 gigapixels", "dark energy", "dark matter", "surveys"]
 ref: roman-seven-wonders
-image: /assets/img/posts/meraviglie-copertina.jpg
-image_alt: "Pulp-style collage with six vertical strips and a disc at the centre: a blue and orange nebula, spiral galaxies, dust clouds, a blue disc divided into wedges, a violet nebula, a fiery nebula and elliptical galaxies"
+image: /assets/img/posts/meraviglie-copertina-en.jpg
+carousel_image: /assets/img/posts/meraviglie-carosello.jpg
+image_alt: "Pulp-style poster with the title “The Seven Wonders of Roman” and the subtitle “The first images from NASA’s new space telescope” over a collage of nebulae and galaxies"
 image_caption: "Digital illustration based on NASA’s collage of the first seven images from the Roman telescope (NASA). Pulp-style artistic interpretation: shapes and colours have been reinterpreted and enhanced. Concept and layout: Redshifted."
 ---
 
