@@ -7,8 +7,7 @@ extra_topics: [solar-system, exoplanetary-science, extragalactic-astrophysics, c
 tags: ["Nancy Grace Roman Space Telescope", "sette meraviglie di Roman", "10 gigapixel", "energia oscura", "materia oscura", "survey"]
 ref: roman-seven-wonders
 image: /assets/img/posts/meraviglie-copertina.jpg
-image_position: "center bottom"
-image_alt: "Illustrazione retro in stile pulp con sette strisce verticali: una nebulosa azzurra e arancione, galassie a spirale, nubi di polvere, un disco blu diviso in spicchi, una nebulosa viola, un'altra nebulosa di fuoco e galassie ellittiche; in basso il titolo “Le sette meraviglie di Roman – Le prime immagini del nuovo telescopio spaziale della NASA”"
+image_alt: "Collage in stile pulp con sei strisce verticali e un disco al centro: una nebulosa azzurra e arancione, galassie a spirale, nubi di polvere, un disco blu diviso in spicchi, una nebulosa viola, una nebulosa di fuoco e galassie ellittiche"
 image_caption: "Illustrazione digitale realizzata a partire dal collage della NASA con le prime sette immagini del telescopio Roman (NASA). Interpretazione artistica in stile pulp: forme e colori sono stati reinterpretati e accentuati. Ideazione e impaginazione: Redshifted."
 ---
 
