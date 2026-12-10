@@ -6,7 +6,7 @@ topic: milky-way
 tags: ["complesso della Nebulosa della Carena", "messa in servizio", "Galactic Plane Survey", "Gum 31", "NGC 3324", "getto stellare", "arrossamento", "Gem Cluster", "NGC 3293", "Eta Carinae", "nebulosa planetaria", "galassie di sfondo", "figure di diffrazione"]
 ref: roman-carina-nebula
 image: /assets/img/posts/carina-copertina.jpg
-image_position: "center bottom"
+carousel_image: /assets/img/posts/carina-carosello.jpg
 image_alt: "Illustrazione in stile pulp della Nebulosa della Carena: al centro una bolla azzurra luminosa, circondata da pilastri e nubi rosse e arancioni, con filamenti blu in alto e otto regioni numerate; in basso il titolo “La Nebulosa della Carena – La culla e la tomba”"
 image_caption: "Illustrazione digitale realizzata a partire dall’immagine della Nebulosa della Carena ripresa dal telescopio Roman (NASA, STScI, Caltech/IPAC). Interpretazione artistica in stile pulp: forme e colori sono stati reinterpretati e accentuati, e le posizioni sono indicative. I numeri indicano le regioni descritte nel testo: 1) Gum 31; 2) i bozzoli di polvere; 3) l’alveare rosso; 4) l’ammasso della Gemma; 5) i filamenti blu; 6) le figure di diffrazione; 7) la nebulosa planetaria; 8) le galassie di sfondo. Ideazione e impaginazione: Redshifted."
 ---

@@ -6,7 +6,7 @@ topic: milky-way
 tags: ["Carina Nebula complex", "commissioning", "Galactic Plane Survey", "Gum 31", "NGC 3324", "stellar jet", "reddening", "Gem Cluster", "NGC 3293", "Eta Carinae", "planetary nebula", "background galaxies", "diffraction spikes"]
 ref: roman-carina-nebula
 image: /assets/img/posts/carina-copertina.jpg
-image_position: "center bottom"
+carousel_image: /assets/img/posts/carina-carosello.jpg
 image_alt: "Pulp-style illustration of the Carina Nebula: a glowing blue bubble at the centre, surrounded by pillars and red and orange clouds, with blue filaments at the top and eight numbered regions; the title across the bottom reads “La Nebulosa della Carena – La culla e la tomba”"
 image_caption: "Digital illustration based on the image of the Carina Nebula taken by the Roman telescope (NASA, STScI, Caltech/IPAC). Pulp-style artistic interpretation: shapes and colours have been reinterpreted and enhanced, and positions are approximate. The numbers indicate the regions described in the text: 1) Gum 31; 2) the dust cocoons; 3) the red beehive; 4) the Gem Cluster; 5) the blue filaments; 6) the diffraction spikes; 7) the planetary nebula; 8) the background galaxies. Concept and layout: Redshifted."
 ---
