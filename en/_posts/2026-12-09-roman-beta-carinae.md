@@ -7,7 +7,7 @@ extra_topics: [milky-way]
 tags: ["Beta Carinae", "Coronagraph Instrument", "coronagraph", "exoplanets", "deformable mirrors", "masks", "direct imaging", "Wide Field Instrument", "habitable zone", "Habitable Worlds Observatory"]
 ref: roman-beta-carinae
 image: /assets/img/posts/beta-carinae-copertina.jpg
-image_position: "center top"
+carousel_image: /assets/img/posts/beta-carinae-carosello.jpg
 image_alt: "Pulp-style illustration: a blue star at the centre of a purple and black vortex, with a shadow monster devouring it; the title “Beta Carinae” across the top and “Il buio che divora la luce” at the bottom"
 image_caption: "Digital illustration based on the observation of Beta Carinae with the Coronagraph Instrument of the Roman telescope (NASA, Caltech/IPAC, STScI). Pulp-style artistic interpretation: shapes and colours have been reinterpreted and enhanced. Concept and layout: Redshifted."
 ---

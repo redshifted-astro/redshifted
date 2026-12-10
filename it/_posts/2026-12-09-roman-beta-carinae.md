@@ -7,7 +7,7 @@ extra_topics: [milky-way]
 tags: ["Beta Carinae", "Coronagraph Instrument", "coronografo", "esopianeti", "specchi deformabili", "maschere", "imaging diretto", "Wide Field Instrument", "zona abitabile", "Habitable Worlds Observatory"]
 ref: roman-beta-carinae
 image: /assets/img/posts/beta-carinae-copertina.jpg
-image_position: "center top"
+carousel_image: /assets/img/posts/beta-carinae-carosello.jpg
 image_alt: "Illustrazione in stile pulp: una stella azzurra al centro di un vortice viola e nero, con un mostro d'ombra che la divora; in alto il titolo “Beta Carinae”, in basso “Il buio che divora la luce”"
 image_caption: "Illustrazione digitale realizzata a partire dall'osservazione di Beta Carinae con il Coronagraph Instrument del telescopio Roman (NASA, Caltech/IPAC, STScI). Interpretazione artistica in stile pulp: forme e colori sono stati reinterpretati e accentuati. Ideazione e impaginazione: Redshifted."
 ---
