@@ -11,7 +11,8 @@ layout: default
   <article class="post">
     <header class="post-header">
       {%- if topic_obj %}
-      <a class="eyebrow" href="{{ '/' | append: lang | append: '/topics/' | append: topic_obj.id | append: '/' | relative_url }}">{{ topic_obj.name[lang] }}</a>
+      {%- if topic_obj.path %}{% assign tpath = topic_obj.path %}{% else %}{% assign tpath = 'topics/' | append: topic_obj.id %}{% endif %}
+      <a class="eyebrow" href="{{ '/' | append: lang | append: '/' | append: tpath | append: '/' | relative_url }}">{{ topic_obj.name[lang] }}</a>
       {%- endif %}
       <h1>{{ page.title | escape }}</h1>
       <p class="post-meta">

@@ -26,8 +26,10 @@ Questa guida spiega come pubblicare articoli e come modificare il sito **senza u
 |---|---|---|
 | `title` | Titolo dell'articolo | sì |
 | `description` | Breve riassunto, mostrato nella scheda e su Google | consigliato |
-| `topic` | Argomento: `solar-system`, `exoplanetary-science`, `milky-way`, `extragalactic-astrophysics`, `cosmology`, `special-features` | consigliato |
+| `topic` | Argomento: `solar-system`, `exoplanetary-science`, `milky-way`, `extragalactic-astrophysics`, `cosmology`, `special-features`; oppure una delle due rubriche: `signal-or-noise` (*Segnale o rumore?*) e `pioneers` (*I pionieri del cosmo*) | consigliato |
 | `extra_topics` | Argomenti aggiuntivi in cui far comparire l'articolo, tra parentesi quadre: `[special-features]`. L'etichetta sopra il titolo resta quella di `topic` | no |
+| `surname` | Solo per gli articoli de *I pionieri del cosmo* (`topic: pioneers`): il cognome dello scienziato o della scienziata, per esempio `"Cannon"`. Decide sotto quale lettera dell'alfabeto compare la storia. Se manca, si usa la prima lettera del titolo | sì, per `pioneers` |
+| `letter` | Solo per `pioneers`: forza una lettera diversa, utile per i cognomi con particella (`surname: "de Sitter"` con `letter: S`) | no |
 | `tags` | Parole chiave tra parentesi quadre, separate da virgola: `[cosmologia, materia oscura]` | consigliato |
 | `ref` | Nome che collega la versione italiana e quella inglese dello stesso articolo (vedi sotto) | solo se tradotto |
 | `image` | Immagine di copertina, per esempio `/assets/img/posts/orione.jpg` | no |
@@ -42,6 +44,20 @@ Questa guida spiega come pubblicare articoli e come modificare il sito **senza u
 Attenzione a due cose:
 - se il titolo o il riassunto contengono i due punti `:`, lascia sempre le virgolette `"..."` attorno al testo;
 - i tag vanno scritti con le parentesi quadre, altrimenti una parola con spazio viene spezzata in due.
+
+
+---
+
+## 2-bis. Le due rubriche: *Segnale o rumore?* e *I pionieri del cosmo*
+
+Sono due sezioni a parte: stanno nel menu, dopo *Missioni & Telescopi*, e in *Esplora gli argomenti*, dopo *Cosmologia*. Hanno un indirizzo tutto loro (non stanno sotto `/topics/`).
+
+- **Segnale o rumore?** (`/it/signal-or-noise/`, `/en/signal-or-noise/`): per pubblicarvi un articolo scrivi `topic: signal-or-noise`.
+- **I pionieri del cosmo** (`/it/pioneers/`, `/en/pioneers/`): la pagina mostra solo l'alfabeto. Cliccando una lettera compaiono le storie degli scienziati con quel cognome. Per pubblicare una storia scrivi `topic: pioneers` e `surname: "Cannon"` (il cognome). L'alfabeto si aggiorna da solo: le lettere con storie si illuminano e mostrano quante sono, le altre restano spente.
+
+Se un articolo ha entrambi i campi, `letter` vince su `surname`.
+
+Il titolo e il sottotitolo delle due rubriche si cambiano in `_data/topics.yml` (nel menu compare solo il titolo, il sottotitolo compare nella pagina *Argomenti* e in cima alla rubrica); le scritte del menu sono in `_data/i18n.yml` (`nav: signal` e `nav: pioneers`).
 
 ---
 

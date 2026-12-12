@@ -1,0 +1,115 @@
+---
+layout: default
+---
+{%- assign lang = page.lang -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- assign topic = site.data.topics | where: 'id', 'pioneers' | first -%}
+{%- assign lang_posts = site.posts | where: 'lang', lang -%}
+{%- assign pioneer_posts = lang_posts | where: 'topic', 'pioneers' | sort: 'surname' -%}
+{%- assign letters = 'A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z' | split: ',' -%}
+
+<main class="container pioneers-page">
+  <span class="eyebrow">{{ topic.label[lang] }}</span>
+  <h1>{{ topic.name[lang] }}</h1>
+  <p class="intro">{{ topic.description[lang] }}</p>
+
+  <nav class="alphabet" id="alphabet" aria-label="{{ t.pioneers_alphabet }}">
+    {%- for l in letters %}
+    {%- assign n = 0 -%}
+    {%- for p in pioneer_posts -%}
+      {%- include initial.html post=p -%}
+      {%- if initial == l -%}{%- assign n = n | plus: 1 -%}{%- endif -%}
+    {%- endfor %}
+    {%- if n > 0 %}
+    <a class="alpha-tile has" href="#letter-{{ l }}" data-letter="{{ l }}" aria-pressed="false"><span class="alpha-letter">{{ l }}</span><span class="alpha-count">{{ n }}</span><span class="alpha-sr"> – {{ n }} {% if n == 1 %}{{ t.story_one }}{% else %}{{ t.story_many }}{% endif %}</span></a>
+    {%- else %}
+    <span class="alpha-tile" aria-hidden="true"><span class="alpha-letter">{{ l }}</span></span>
+    {%- endif %}
+    {%- endfor %}
+  </nav>
+
+  <p class="alpha-hint" id="alpha-hint">{% if pioneer_posts.size > 0 %}{{ t.pioneers_hint }}{% else %}{{ t.pioneers_soon }}{% endif %}</p>
+
+  <div class="alpha-results" id="alpha-results">
+    {%- for l in letters %}
+    {%- assign n = 0 -%}
+    {%- for p in pioneer_posts -%}
+      {%- include initial.html post=p -%}
+      {%- if initial == l -%}{%- assign n = n | plus: 1 -%}{%- endif -%}
+    {%- endfor %}
+    {%- if n > 0 %}
+    <section class="alpha-group" id="letter-{{ l }}" data-letter="{{ l }}" hidden aria-labelledby="alpha-head-{{ l }}">
+      <h2 class="alpha-head" id="alpha-head-{{ l }}" tabindex="-1"><span class="alpha-head-letter">{{ l }}</span><span class="alpha-head-count">{{ n }} {% if n == 1 %}{{ t.story_one }}{% else %}{{ t.story_many }}{% endif %}</span></h2>
+      <div class="cards">
+        {%- for p in pioneer_posts %}
+        {%- include initial.html post=p -%}
+        {%- if initial == l %}
+        {% include card.html post=p lang=lang %}
+        {%- endif %}
+        {%- endfor %}
+      </div>
+      <p class="center"><a class="btn btn-outline alpha-back" href="#alphabet"><i class="fas fa-arrow-up" aria-hidden="true"></i> {{ t.pioneers_back }}</a></p>
+    </section>
+    {%- endif %}
+    {%- endfor %}
+  </div>
+
+  <noscript><style>.alpha-group[hidden] { display: block !important; }</style></noscript>
+  <p class="center"><a class="btn btn-primary" href="{{ '/' | append: lang | append: '/topics/' | relative_url }}"><i class="fas fa-layer-group" aria-hidden="true"></i> {{ t.all_topics }}</a></p>
+</main>
+
+<script>
+(function () {
+  var tiles = document.querySelectorAll('.alpha-tile.has');
+  var groups = document.querySelectorAll('.alpha-group');
+  var hint = document.getElementById('alpha-hint');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!tiles.length) return;
+
+  function show(letter, scroll) {
+    var i;
+    for (i = 0; i < groups.length; i++) groups[i].hidden = groups[i].getAttribute('data-letter') !== letter;
+    for (i = 0; i < tiles.length; i++) {
+      var on = tiles[i].getAttribute('data-letter') === letter;
+      tiles[i].classList.toggle('on', on);
+      tiles[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+    if (hint) hint.hidden = !!letter;
+    if (letter && scroll) {
+      var g = document.getElementById('letter-' + letter);
+      if (g) {
+        g.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+        var h = g.querySelector('.alpha-head');
+        if (h && h.focus) h.focus({ preventScroll: true });
+      }
+    }
+  }
+  function fromHash() {
+    var m = /^#(?:letter-)?([A-Za-z])$/.exec(location.hash);
+    var L = m ? m[1].toUpperCase() : '';
+    if (L && !document.getElementById('letter-' + L)) L = '';
+    return L;
+  }
+  var current = '';
+  Array.prototype.forEach.call(tiles, function (tile) {
+    tile.addEventListener('click', function (e) {
+      e.preventDefault();
+      var L = tile.getAttribute('data-letter');
+      if (current === L) {
+        current = '';
+        show('', false);
+        if (history.pushState) history.pushState(null, '', location.pathname + location.search);
+      } else {
+        current = L;
+        show(L, true);
+        if (history.pushState) history.pushState(null, '', location.pathname + location.search + '#' + L);
+      }
+    });
+  });
+  function sync() { current = fromHash(); show(current, false); }
+  window.addEventListener('popstate', sync);
+  window.addEventListener('hashchange', sync);
+  current = fromHash();
+  show(current, !!current);
+})();
+</script>

@@ -1,5 +1,6 @@
 # Gli argomenti del sito. Per ogni argomento:
 #   id          = nome breve usato nell'indirizzo e nel campo "topic:" degli articoli
+#   path        = (facoltativo) indirizzo della sezione dopo /it/ o /en/; se manca è topics/<id>
 #   icon        = nome del disegno nella cartella assets/icons (senza .svg)
 #   label/name/description = testi in italiano (it) e in inglese (en)
 
@@ -63,11 +64,37 @@
     it: "Espansione cosmica, universo primordiale, materia oscura, energia oscura, fondo cosmico di microonde ed evoluzione della struttura a grande scala."
     en: "Cosmic expansion, the early universe, dark matter, dark energy, the cosmic microwave background and the evolution of large-scale cosmic structure."
 
+- id: signal-or-noise
+  path: signal-or-noise
+  icon: segnale-rumore
+  label:
+    it: "06 / VERIFICA DEI FATTI"
+    en: "06 / FACT-CHECKING"
+  name:
+    it: "Segnale o rumore?"
+    en: "Signal or noise?"
+  description:
+    it: "Smontiamo le bufale con la scienza."
+    en: "Debunking hoaxes with science."
+
+- id: pioneers
+  path: pioneers
+  icon: pionieri
+  label:
+    it: "07 / STORIA DELL'ASTROFISICA"
+    en: "07 / HISTORY OF ASTROPHYSICS"
+  name:
+    it: "I pionieri del cosmo"
+    en: "Pioneers of the Cosmos"
+  description:
+    it: "Storie di scienziati e scienziate che hanno rivoluzionato la nostra concezione dell'Universo."
+    en: "Stories of the scientists who revolutionised our understanding of the Universe."
+
 - id: special-features
   icon: libro-stella
   label:
-    it: "06 / RACCOLTE EDITORIALI"
-    en: "06 / EDITORIAL COLLECTIONS"
+    it: "08 / RACCOLTE EDITORIALI"
+    en: "08 / EDITORIAL COLLECTIONS"
   name:
     it: "Approfondimenti"
     en: "Special Features"

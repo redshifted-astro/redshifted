@@ -9,6 +9,8 @@
     <a href="{{ '/' | append: lang | append: '/journal/' | relative_url }}"{% if page.url contains '/journal/' %} class="active"{% endif %}><i class="fas fa-book" aria-hidden="true"></i> {{ t.nav.journal }}</a>
     <a href="{{ '/' | append: lang | append: '/topics/' | relative_url }}"{% if page.url contains '/topics/' %} class="active"{% endif %}><i class="fas fa-layer-group" aria-hidden="true"></i> {{ t.nav.topics }}</a>
     <a href="{{ '/' | append: lang | append: '/missions/' | relative_url }}"{% if page.url contains '/missions/' %} class="active" aria-current="page"{% endif %}><i class="fas fa-rocket" aria-hidden="true"></i> {{ t.nav.missions }}</a>
+    <a href="{{ '/' | append: lang | append: '/signal-or-noise/' | relative_url }}"{% if page.url contains '/signal-or-noise/' %} class="active" aria-current="page"{% endif %}><i class="fas fa-wave-square" aria-hidden="true"></i> {{ t.nav.signal }}</a>
+    <a href="{{ '/' | append: lang | append: '/pioneers/' | relative_url }}"{% if page.url contains '/pioneers/' %} class="active" aria-current="page"{% endif %}><i class="fas fa-user-astronaut" aria-hidden="true"></i> {{ t.nav.pioneers }}</a>
     <a href="{{ '/' | append: lang | append: '/downloads/' | relative_url }}"{% if page.url contains '/downloads/' %} class="active" aria-current="page"{% endif %}><i class="fas fa-download" aria-hidden="true"></i> {{ t.nav.downloads }}</a>
 
     <form class="site-search" role="search" action="{{ '/' | append: lang | append: '/journal/' | relative_url }}" method="get" data-index="{{ '/search.json' | relative_url }}" data-lang="{{ lang }}" data-none="{{ t.search_none | escape }}" data-error="{{ t.search_error | escape }}">

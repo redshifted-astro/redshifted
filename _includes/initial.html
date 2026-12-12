@@ -1,0 +1,7 @@
+{%- comment -%}
+  Calcola la lettera iniziale di una storia dei "I pionieri del cosmo" e la mette nella variabile "initial".
+  Usa il campo "letter" se c'è, altrimenti "surname" (il cognome), altrimenti la prima lettera del titolo.
+  Le lettere accentate contano come la lettera semplice (É = E).
+{%- endcomment -%}
+{%- assign _src = include.post.letter | default: include.post.surname | default: include.post.title -%}
+{%- assign initial = _src | strip | slice: 0 | upcase | replace: 'À', 'A' | replace: 'Á', 'A' | replace: 'Â', 'A' | replace: 'Ä', 'A' | replace: 'Å', 'A' | replace: 'Ç', 'C' | replace: 'Č', 'C' | replace: 'È', 'E' | replace: 'É', 'E' | replace: 'Ê', 'E' | replace: 'Ë', 'E' | replace: 'Ì', 'I' | replace: 'Í', 'I' | replace: 'Î', 'I' | replace: 'Ï', 'I' | replace: 'Ñ', 'N' | replace: 'Ò', 'O' | replace: 'Ó', 'O' | replace: 'Ô', 'O' | replace: 'Ö', 'O' | replace: 'Ø', 'O' | replace: 'Š', 'S' | replace: 'Ù', 'U' | replace: 'Ú', 'U' | replace: 'Û', 'U' | replace: 'Ü', 'U' | replace: 'Ž', 'Z' -%}
