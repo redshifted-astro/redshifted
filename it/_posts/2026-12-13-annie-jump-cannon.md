@@ -76,8 +76,8 @@ Ora fermatevi un momento a pensarci. Quanto è stato assurdo impedire a degli es
 
 ## Fonti e crediti
 
-- Center for Astrophysics | Harvard &amp; Smithsonian, Wolbach Library, <a href="https://library.cfa.harvard.edu/annie-jump-cannon/astronomy-and-spectroscopy"><em>Annie Jump Cannon: Astronomy and Spectroscopy</em></a>
-- Center for Astrophysics | Harvard &amp; Smithsonian, Harvard Plate Stacks, <a href="https://platestacks.cfa.harvard.edu/women-at-hco/annie-jump-cannon"><em>Women at HCO: Annie Jump Cannon</em></a>
+- Center for Astrophysics &#124; Harvard &amp; Smithsonian, Wolbach Library, <a href="https://library.cfa.harvard.edu/annie-jump-cannon/astronomy-and-spectroscopy"><em>Annie Jump Cannon: Astronomy and Spectroscopy</em></a>
+- Center for Astrophysics &#124; Harvard &amp; Smithsonian, Harvard Plate Stacks, <a href="https://platestacks.cfa.harvard.edu/women-at-hco/annie-jump-cannon"><em>Women at HCO: Annie Jump Cannon</em></a>
 - American Institute of Physics, <a href="https://www.aip.org/history/harvard-observatory/labor-status-women-computers"><em>Harvard College Observatory: the labor and status of the women computers</em></a>
 - American Institute of Physics, <a href="https://www.aip.org/library/women-leaders-in-astronomy"><em>Women leaders in astronomy</em></a>
 - American Astronomical Society, <a href="https://aas.org/about/grants-and-prizes/annie-j-cannon-award-astronomy"><em>Annie Jump Cannon Award in Astronomy</em></a>
