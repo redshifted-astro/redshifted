@@ -58,7 +58,7 @@ La lettera, da sola, non racconta però tutto. Due stelle con la stessa classe p
 
 Il lavoro delle Harvard Computers era fondamentale per l'astronomia, ma all'epoca era considerato un'attività di routine, ripetitiva e subordinata. Era anche una forma di manodopera a basso costo: le calcolatrici lavoravano sei giorni a settimana e guadagnavano tra 25 e 50 centesimi l'ora, molto meno degli uomini. Come scrisse più tardi Cecilia Payne, erano state scelte “per lavorare, non per pensare”.
 
-Anche quando il suo nome divenne famoso, i riconoscimenti istituzionali tardarono ad arrivare. Nel 1911 fu nominata curatrice delle fotografie astronomiche, ma Harvard non la fece mai entrare ufficialmente nel corpo docente: solo nel 1938 ricevette il titolo di William Cranch Bond Astronomer. Nel 1923 la National Academy of Sciences respinse la sua elezione.
+Anche quando il suo nome divenne famoso, i riconoscimenti istituzionali tardarono ad arrivare. Nel 1911 fu nominata curatrice delle fotografie astronomiche, ma per decenni Harvard non le diede un incarico accademico ufficiale: solo nel 1938 ricevette il titolo di William Cranch Bond Astronomer. Nel 1923 la National Academy of Sciences respinse la sua elezione.
 
 E per tutta la carriera convisse con una sordità quasi totale. Imparò a usare un apparecchio acustico e a leggere le labbra, e continuò a lavorare.
 
@@ -66,7 +66,7 @@ Fuori dall'osservatorio si batteva per un mondo più giusto: era una suffragista
 
 ## L'eredità
 
-Nel 1925 l'Università di Oxford le conferì un dottorato honoris causa in Scienze: era la prima volta che quell'ateneo assegnava questo titolo a una donna. Nel 1931 fu la prima donna a ricevere la Henry Draper Medal della National Academy of Sciences. Fu anche tesoriera dell'American Astronomical Society dal 1912 al 1919: l'unica donna nel consiglio direttivo della Società fino agli anni Cinquanta.
+Nel 1925 l'Università di Oxford le conferì un dottorato honoris causa in Scienze: era la prima volta che quell'ateneo assegnava questo titolo a una donna. Nel 1931 fu la prima donna a ricevere la Henry Draper Medal della National Academy of Sciences. Fu anche tesoriera dell'American Astronomical Society dal 1912 al 1919: la prima donna eletta a una carica nella Società. Dopo di lei, una donna tornò a ricoprirne una solo nel 1958.
 
 Eppure il suo sistema non porta il suo nome: lo chiamiamo ancora “la classificazione spettrale di Harvard”. Lei si prese una piccola rivincita a modo suo. Nel 1932 vinse l'Ellen Richards Research Prize e usò quel denaro per istituire un premio per le giovani astronome: l'Annie Jump Cannon Award, che l'American Astronomical Society assegna ancora oggi. La prima a vincerlo fu proprio Cecilia Payne, la scienziata che aveva dato un significato fisico alla sua sequenza.
 

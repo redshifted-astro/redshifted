@@ -58,7 +58,7 @@ The letter alone, however, does not tell the whole story. Two stars of the same 
 
 The work of the Harvard Computers was fundamental to astronomy, but at the time it was considered routine, repetitive and subordinate work. It was also a form of cheap labour: the computers worked six days a week and earned between 25 and 50 cents an hour, far less than men. As Cecilia Payne later wrote, they had been chosen “to work, not to think”.
 
-Even when her name became famous, institutional recognition was slow to come. In 1911 she was appointed curator of astronomical photographs, but Harvard never made her an official member of its faculty: only in 1938 did she receive the title of William Cranch Bond Astronomer. In 1923 the National Academy of Sciences rejected her election.
+Even when her name became famous, institutional recognition was slow to come. In 1911 she was appointed curator of astronomical photographs, but for decades Harvard did not give her an official academic appointment: only in 1938 did she receive the title of William Cranch Bond Astronomer. In 1923 the National Academy of Sciences rejected her election.
 
 And throughout her career she lived with almost total deafness. She learned to use a hearing aid and to lip-read, and she kept on working.
 
@@ -66,7 +66,7 @@ Outside the observatory she fought for a fairer world: she was a suffragist, a m
 
 ## Her legacy
 
-In 1925 the University of Oxford awarded her an honorary doctorate in science: it was the first time the university had conferred this degree on a woman. In 1931 she became the first woman to receive the Henry Draper Medal of the National Academy of Sciences. She was also treasurer of the American Astronomical Society from 1912 to 1919: the only woman on the Society's executive board until the 1950s.
+In 1925 the University of Oxford awarded her an honorary doctorate in science: it was the first time the university had conferred this degree on a woman. In 1931 she became the first woman to receive the Henry Draper Medal of the National Academy of Sciences. She was also treasurer of the American Astronomical Society from 1912 to 1919: the first woman elected to an office in the Society. After her, a woman held an office again only in 1958.
 
 And yet her system does not bear her name: we still call it “the Harvard spectral classification”. She took a small revenge in her own way. In 1932 she won the Ellen Richards Research Prize and used the money to establish an award for young women astronomers: the Annie Jump Cannon Award, which the American Astronomical Society still presents today. The first to win it was Cecilia Payne herself, the scientist who had given physical meaning to her sequence.
 
