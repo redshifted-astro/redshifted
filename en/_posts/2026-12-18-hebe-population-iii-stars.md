@@ -13,7 +13,7 @@ image_caption: "On the left, an artistic illustration of Hebe’s environment: a
 
 In the beginning there was nothing to burn but hydrogen and helium. From that pure matter the first stars of the universe were born: blinding giants that lived very briefly and, as they died, forged the atoms we are made of today. No one had ever seen these almost mythological creatures. Now the **James Webb Space Telescope** may have found some of them, hidden in a tiny galaxy called **Hebe**!
 
-And the name could not have been more fitting. In Greek mythology Hebe was the goddess of youth, the handmaiden who poured nectar for the gods on Olympus. The stars hidden in her galaxy are like her handmaidens: extremely young, extremely pure, and destined to pour into the universe their most precious gift, the elements that did not exist before them!
+And the name could not have been more fitting. In Greek mythology Hebe was the goddess of youth, the one who poured nectar for the gods on Olympus. The stars hidden in her galaxy are like her handmaidens: extremely young, extremely pure, and destined to pour into the universe their most precious gift, the elements that did not exist before them!
 
 ## The stars no one has ever seen
 
