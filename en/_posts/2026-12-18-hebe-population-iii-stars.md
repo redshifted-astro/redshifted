@@ -29,7 +29,7 @@ But the first stars and the first galaxies probably did not enrich all of the pr
 
 The name Hebe is no coincidence, because this galaxy lives in an extremely young universe, only 440 million years old, at redshift 10.6!
 
-It was first identified in 2024 by Roberto Maiolino, of the University of Cambridge, and Hannah Übler, using Webb data. It lies about 3 kiloparsecs, or about 10,000 light-years, from a much larger and more famous galaxy: **GN-z11**. The researchers think Hebe may orbit it, just as some small dwarf galaxies, known as ultra-faint dwarfs, orbit the Milky Way. And perhaps it was precisely the gravity of GN-z11 that attracted and compressed Hebe's gas, igniting its stars!!
+It was first identified in 2024 by Roberto Maiolino, of the University of Cambridge, and Hannah Übler, using Webb data. It lies about 3 kiloparsecs, or about 10,000 light-years, from a much larger and more famous galaxy: **GN-z11**. The researchers think Hebe may orbit it, just as some small dwarf galaxies, known as ultra-faint dwarfs, orbit the Milky Way. One possibility, still to be tested, is that it was precisely the gravity of GN-z11 that attracted and compressed Hebe's gas, igniting its stars!!
 
 There is also some unexpected help. Along the same line of sight, much closer to us, there is another galaxy that acts as a gravitational lens: with its mass it curves space and magnifies Hebe's light by about one and a half times. An advantage, but also a nuisance, because its light overlaps with Hebe's and makes everything harder to measure.
 
@@ -44,7 +44,7 @@ Hebe lived during the **Epoch of Reionisation**, when the universe was still wra
 
 Hebe's stars are too distant and faint to be seen one by one. Astronomers read their signature in the light of the gas around them, splitting it with Webb's NIRSpec instrument.
 
-Hebe's spectrum shows two bright lines and no trace of metals. The first, extraordinarily intense, is a line of ionised helium, that is, helium that has lost both of its electrons: stripping them away requires extremely powerful ultraviolet light, which only extremely hot stars can produce. It sets off as ultraviolet light but, because of the expansion of the universe, reaches us in the infrared, at about 1.9 micrometres. The second is a hydrogen line, detected independently by another study.
+Hebe's spectrum shows two bright lines and no trace of metals. The first, extraordinarily intense, is a line of ionised helium, it forms when a helium nucleus, with no electrons left, captures one. Stripping them away in the first place requires extremely powerful ultraviolet light, which only extremely hot stars can produce. It sets off as ultraviolet light but, because of the expansion of the universe, reaches us in the infrared, at about 1.9 micrometres. The second is a hydrogen line, detected independently by another study.
 
 And the metals? In the same range of the spectrum, astronomers expected the lines of carbon, nitrogen and oxygen that are usually seen in distant galaxies. There is no trace of them.
 
@@ -58,8 +58,8 @@ And the metals? In the same range of the spectrum, astronomers expected the line
 Such intense light could, however, have had other explanations, and the researchers tested them one by one.
 
 1. It could have been **Wolf-Rayet stars**, extremely hot and extremely luminous stars which, however, would have left a different signature in the helium line, along with other signals that Webb does not see.
-2. A small black hole, born from the direct collapse of a gas cloud or even in the first instants of the universe, devouring the material around it. However, it would struggle to produce lines so intense and with that shape.
-3. The active supermassive black hole at the centre of the nearby GN-z11. But it is too far away to produce the observed helium emission: this hypothesis is ruled out with confidence.
+2. A small black hole, born from the direct collapse of a gas cloud or even in the first instants of the universe, devouring the material around it. However, the observed helium and hydrogen lines are too intense for this hypothesis.
+3. The active supermassive black hole at the centre of the nearby GN-z11. But it is too far away to produce the observed helium emission: this hypothesis is ruled out.
 
 Only one suspect remains: models with Population III stars are the only ones that describe Webb's data well!!
 
@@ -67,7 +67,7 @@ Only one suspect remains: models with Population III stars are the only ones tha
 
 The analyses suggest that Hebe's stars exceed 100 solar masses on average! Their ultraviolet light is so intense that, if one of them took the place of the Sun, it would cause a lethal sunburn almost instantly!
 
-And that is not all. The spectrum reveals two distinct star clusters, and in both, at least half of the stellar mass appears to be made of Population III stars! In total, these stars would weigh between about 10,000 and a few hundred thousand solar masses. This confirms another long-held prediction: the first stars were also born in groups!
+And that is not all. The spectrum reveals two distinct star clusters, and in both, at least half of the stellar mass appears to be made of Population III stars! In total, these stars would weigh between about 20,000 and 600,000 solar masses. This confirms another long-held prediction: the first stars were also born in groups!
 
 It is incredible: for decades we have been hunting these almost mythological stars and perhaps, today, we have finally found them. And they seem to confirm what we thought we knew about them.
 
@@ -82,11 +82,11 @@ And there is a piece of Italy in this discovery. One of the three scientific pap
 
 It is an extraordinary discovery, and the authors themselves describe it as one of the most convincing pieces of evidence ever found for the existence of Population III stars. But it should be treated with due caution.
 
-Hebe's stars cannot be seen directly: their continuum light has not been detected, even in the deepest data. Everything we know comes from the lines of the gas those stars illuminate, interpreted with models. “No trace of metals” means that the metals are below the threshold Webb can measure, not that they are exactly zero. And the total mass remains uncertain: the magnification of the gravitational lens and the stellar models used could reduce it, even by half.
+Hebe's stars cannot be seen directly: their continuum light has not been detected, even in the deepest data. Everything we know comes from the lines of the gas those stars illuminate, interpreted with models. “No trace of metals” means that the metals are below the threshold Webb can measure, not that they are exactly zero. And the total mass remains uncertain: it depends on the stellar models used and on the correction for the gravitational lens magnification, which is why the studies give a wide range.
 
-Then there is an absence that is no cause for concern. Many models predict that Population III stars should produce a strong hydrogen line called **Lyman-alpha**. Hebe does not show it, but at that time the neutral intergalactic gas absorbed it almost completely.
+Then there is an absence that is no cause for concern. Many models predict that Population III stars should produce a strong hydrogen line called **Lyman-alpha**. Hebe does not show it, but at that time the neutral intergalactic gas could have absorbed it almost completely.
 
-The data come from two large Webb observing programmes, the **JADES** survey and the **GA-NIFS** programme, and they are public. New observations may strengthen, or call into question, this interpretation.
+The data come from two large Webb observing programmes, the **JADES** survey and the **GA-NIFS** programme; the data of programme 4528 are in the public MAST archive. New observations may strengthen, or call into question, this interpretation.
 
 Meanwhile, for the first time, we may have glimpsed the protagonists of the cosmic dawn: colossi of hydrogen and helium, lit up in a young galaxy on the edge of a larger one, when the universe was still immersed in fog. The stars that gave us everything else.
 

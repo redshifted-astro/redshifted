@@ -29,7 +29,7 @@ Ma le prime stelle e le prime galassie probabilmente non arricchirono tutto il g
 
 Il nome Hebe non è un caso perché questa galassia vive in un universo giovanissimo che aveva appena 440 milioni di anni, a redshift 10.6!
 
-È stata individuata per la prima volta nel 2024 da Roberto Maiolino, dell'Università di Cambridge, e da Hannah Übler, con i dati di Webb. Si trova a circa 3 kiloparsec, cioè circa 10.000 anni luce, da una galassia molto più grande e famosa: **GN-z11**. I ricercatori pensano che Hebe possa orbitarle attorno, come alcune piccole galassie nane, dette ultra-deboli, orbitano attorno alla Via Lattea. E forse è stata proprio la gravità di GN-z11 ad attirare e comprimere il gas di Hebe, accendendo le sue stelle!!
+È stata individuata per la prima volta nel 2024 da Roberto Maiolino, dell'Università di Cambridge, e da Hannah Übler, con i dati di Webb. Si trova a circa 3 kiloparsec, cioè circa 10.000 anni luce, da una galassia molto più grande e famosa: **GN-z11**. I ricercatori pensano che Hebe possa orbitarle attorno, come alcune piccole galassie nane, dette ultra-deboli, orbitano attorno alla Via Lattea. Una possibilità, ancora da verificare, è che sia stata proprio la gravità di GN-z11 ad attirare e comprimere il gas di Hebe, accendendo le sue stelle!!
 
 C'è anche un aiuto inatteso. Lungo la stessa linea di vista, molto più vicina a noi, c'è un'altra galassia che fa da lente gravitazionale: con la sua massa curva lo spazio e ingrandisce la luce di Hebe di circa una volta e mezza. Un vantaggio, ma anche un fastidio, perché la sua luce si sovrappone a quella di Hebe e rende tutto più difficile da misurare.
 
@@ -44,7 +44,7 @@ Hebe è vissuta durante l'**Epoca della Reionizzazione**, quando l'universo era 
 
 Le stelle di Hebe sono troppo lontane e deboli per essere viste una per una. Gli astronomi hanno letto la loro firma nella luce del gas che le circonda, scomponendola con lo strumento NIRSpec di Webb.
 
-Lo spettro di Hebe mostra due righe luminose e nessuna traccia di metalli. La prima, straordinariamente intensa, è una riga dell'elio ionizzato, cioè dell'elio che ha perso entrambi gli elettroni: per strapparglieli serve una luce ultravioletta potentissima, che solo stelle estremamente calde riescono a produrre. Partita come luce ultravioletta, a causa dell'espansione dell'universo ci arriva nell'infrarosso, a circa 1.9 micrometri. La seconda è una riga dell'idrogeno, rilevata in modo indipendente da un altro studio.
+Lo spettro di Hebe mostra due righe luminose e nessuna traccia di metalli. La prima, straordinariamente intensa, è una riga dell'elio ionizzato: si forma quando un nucleo di elio, senza più elettroni, ne cattura uno. Per strapparglieli prima serve una luce ultravioletta potentissima, che solo stelle estremamente calde riescono a produrre. Partita come luce ultravioletta, a causa dell'espansione dell'universo ci arriva nell'infrarosso, a circa 1.9 micrometri. La seconda è una riga dell'idrogeno, rilevata in modo indipendente da un altro studio.
 
 E i metalli? Nello stesso intervallo dello spettro gli astronomi si aspettavano le righe di carbonio, azoto e ossigeno che si vedono di solito nelle galassie lontane. Non ce n'è traccia.
 
@@ -58,8 +58,8 @@ E i metalli? Nello stesso intervallo dello spettro gli astronomi si aspettavano 
 Una luce così intensa poteva avere, però, altre spiegazioni, e i ricercatori le hanno messe alla prova una per una.
 
 1. Poteva trattarsi di **stelle di Wolf-Rayet**, ovvero stelle caldissime e luminosissime che, però, avrebbero lasciato una firma diversa nella riga dell'elio, insieme ad altri segnali che Webb non vede.
-2. Un piccolo buco nero, nato dal collasso diretto di una nube di gas o addirittura nei primi istanti dell'universo, che divora il materiale attorno a sé. Tuttavia, faticherebbe a produrre righe così intense e con quella forma.
-3. Il buco nero supermassiccio attivo al centro della vicina GN-z11. Però, è troppo lontano per produrre l'emissione di elio osservata: questa ipotesi è esclusa con sicurezza.
+2. Un piccolo buco nero, nato dal collasso diretto di una nube di gas o addirittura nei primi istanti dell'universo, che divora il materiale attorno a sé. Tuttavia, le righe osservate di elio e idrogeno sono troppo intense per questa ipotesi.
+3. Il buco nero supermassiccio attivo al centro della vicina GN-z11. Però, è troppo lontano per produrre l'emissione di elio osservata: questa ipotesi è esclusa.
 
 Resta un solo sospettato: i modelli con stelle di Popolazione III sono gli unici che descrivono bene i dati di Webb!!
 
@@ -67,7 +67,7 @@ Resta un solo sospettato: i modelli con stelle di Popolazione III sono gli unici
 
 Le analisi suggeriscono che le stelle di Hebe superino in media le 100 masse solari! La loro luce ultravioletta è così intensa che, se una di loro prendesse il posto del Sole, ci provocherebbe un'ustione letale quasi all'istante!
 
-Non solo. Lo spettro rivela due ammassi stellari distinti, e in entrambi almeno metà della massa stellare sembra fatta di stelle di Popolazione III! In tutto, queste stelle peserebbero tra circa 10.000 e qualche centinaio di migliaia di masse solari. Questo conferma un'altra antica previsione: anche le prime stelle nascevano in gruppo!
+Non solo. Lo spettro rivela due ammassi stellari distinti, e in entrambi almeno metà della massa stellare sembra fatta di stelle di Popolazione III! In tutto, queste stelle peserebbero tra circa 20.000 e 600.000 masse solari. Questo conferma un'altra antica previsione: anche le prime stelle nascevano in gruppo!
 
 È incredibile, da decenni diamo la caccia a queste stelle quasi mitologiche e forse, oggi, finalmente le abbiamo trovate. E sembrano confermare quello che credevamo di sapere su di loro.
 
@@ -82,11 +82,11 @@ E c'è un pezzo d'Italia in questa scoperta. Uno dei tre articoli scientifici è
 
 È una scoperta straordinaria e gli stessi autori la definiscono una delle prove più convincenti mai trovate dell'esistenza delle stelle di Popolazione III. Ma va presa con la giusta cautela.
 
-Le stelle di Hebe non si vedono direttamente: la loro luce continua non è stata rilevata nemmeno con i dati più profondi. Tutto ciò che sappiamo viene dalle righe del gas che quelle stelle illuminano, interpretate con i modelli. “Nessuna traccia di metalli” significa che i metalli sono sotto la soglia che Webb riesce a misurare, non che siano esattamente zero. E la massa totale resta incerta: l'ingrandimento della lente gravitazionale e i modelli stellari usati potrebbero ridurla, anche della metà.
+Le stelle di Hebe non si vedono direttamente: la loro luce continua non è stata rilevata nemmeno con i dati più profondi. Tutto ciò che sappiamo viene dalle righe del gas che quelle stelle illuminano, interpretate con i modelli. “Nessuna traccia di metalli” significa che i metalli sono sotto la soglia che Webb riesce a misurare, non che siano esattamente zero. E la massa totale resta incerta: dipende dai modelli stellari usati e dalla correzione per l'ingrandimento della lente gravitazionale, per questo gli studi indicano un intervallo ampio.
 
-C'è poi un'assenza che non preoccupa. Molti modelli prevedono che le stelle di Popolazione III producano una forte riga dell'idrogeno chiamata **Lyman-alfa**. Hebe non la mostra, ma a quell'epoca il gas neutro intergalattico la assorbiva quasi del tutto.
+C'è poi un'assenza che non preoccupa. Molti modelli prevedono che le stelle di Popolazione III producano una forte riga dell'idrogeno chiamata **Lyman-alfa**. Hebe non la mostra, ma a quell'epoca il gas neutro intergalattico poteva assorbirla quasi del tutto.
 
-I dati vengono da due grandi programmi di osservazione di Webb, la survey **JADES** e il programma **GA-NIFS** e sono pubblici. Nuove osservazioni potranno rafforzare, o mettere in discussione, questa interpretazione.
+I dati vengono da due grandi programmi di osservazione di Webb, la survey **JADES** e il programma **GA-NIFS**; i dati del programma 4528 si trovano nell'archivio pubblico MAST. Nuove osservazioni potranno rafforzare, o mettere in discussione, questa interpretazione.
 
 Intanto, per la prima volta, abbiamo forse intravisto i protagonisti dell'alba cosmica: colossi di idrogeno ed elio, accesi in una giovane galassia ai margini di una galassia più grande, quando l'universo era ancora immerso nella nebbia. Le stelle che ci hanno dato tutto il resto.
 
