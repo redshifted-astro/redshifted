@@ -17,7 +17,7 @@ And the name could not have been more fitting. In Greek mythology Hebe was the g
 
 ## The stars no one has ever seen
 
-We have searched for them, imagined them, simulated them and now, perhaps, we have found them! We call them **Population III stars**: they are the first generation of stars, born from “pristine” gas, only hydrogen and helium, the elements produced in the first few minutes after the Big Bang. In astronomy, all elements heavier than helium, such as carbon or oxygen, are called **metals**, and in Population III stars their content is ridiculously low: less than 0.0001%.
+We have searched for them, imagined them, simulated them and now, perhaps, we have found them! We call them **Population III stars**: they are the first generations of stars, born from “pristine” gas, only hydrogen and helium, the elements produced in the first few minutes after the Big Bang. In astronomy, all elements heavier than helium, such as carbon or oxygen, are called **metals**, and in Population III stars their content is ridiculously low: less than 0.0001%.
 
 Until now, everything we knew about them came from theory and simulations. And the simulations said they had to be enormous. The reason is logical: metals help gas to cool down, and cold gas easily breaks up into many small fragments, which become small stars. Without metals the gas stays warm, the clouds do not fragment, and only a few colossi are born.
 

@@ -17,7 +17,7 @@ E il nome non poteva essere più azzeccato. Nella mitologia greca Ebe era la dea
 
 ## Le stelle che nessuno ha mai visto
 
-Le abbiamo cercate, le abbiamo immaginate, le abbiamo simulate e ora, forse, le abbiamo trovate! Le chiamiamo **stelle di Popolazione III** e sono la prima generazione di stelle, nate da un gas “incontaminato”: solo idrogeno ed elio, gli elementi prodotti nei primi minuti dopo il Big Bang. In astronomia tutti gli elementi più pesanti dell'elio, come il carbonio o l'ossigeno, si chiamano **metalli** e nelle stelle di Popolazione III il loro contenuto è ridicolo: sono meno dello 0.0001%.
+Le abbiamo cercate, le abbiamo immaginate, le abbiamo simulate e ora, forse, le abbiamo trovate! Le chiamiamo **stelle di Popolazione III** e sono le prime generazioni di stelle, nate da un gas “incontaminato”: solo idrogeno ed elio, gli elementi prodotti nei primi minuti dopo il Big Bang. In astronomia tutti gli elementi più pesanti dell'elio, come il carbonio o l'ossigeno, si chiamano **metalli** e nelle stelle di Popolazione III il loro contenuto è ridicolo: sono meno dello 0.0001%.
 
 Fino a oggi tutto quello che sapevamo di loro veniva dalla teoria e dalle simulazioni. E le simulazioni dicevano che dovevano essere enormi. Il motivo è logico: i metalli aiutano il gas a raffreddarsi e un gas freddo si spezza facilmente in tanti frammenti piccoli, che diventano stelle piccole. Senza metalli il gas resta caldo, le nubi non si frammentano e nascono pochi colossi.
 
