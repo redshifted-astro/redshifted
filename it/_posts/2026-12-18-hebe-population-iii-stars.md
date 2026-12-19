@@ -13,7 +13,7 @@ image_caption: "A sinistra, illustrazione artistica dell’ambiente di Hebe: poc
 
 All'inizio non c'era niente da bruciare se non idrogeno ed elio. Da quella materia pura nacquero le prime stelle dell'universo: giganti accecanti, vissuti pochissimo, che morendo hanno forgiato gli atomi di cui oggi siamo fatti. Nessuno aveva mai visto queste creature quasi mitologiche. Ora il **Telescopio Spaziale James Webb** potrebbe averne trovate alcune, nascoste in una minuscola galassia di nome **Hebe**!
 
-E il nome non poteva essere più azzeccato. Nella mitologia greca Ebe era la dea della giovinezza, colei che sull'Olimpo versava il nettare agli dèi. Le stelle nascoste nella sua galassia sono come le sue ancelle: giovanissime, purissime e destinate a versare nell'universo il loro dono più prezioso, gli elementi che prima di loro non esistevano!
+E il nome non poteva essere più azzeccato. Nella mitologia greca Ebe era la dea della giovinezza, colei che sull'Olimpo versava il nettare agli dèi. Le stelle nascoste nella sua galassia sono come le sue ancelle: purissime e destinate a versare nell'universo il loro dono più prezioso, gli elementi che prima di loro non esistevano!
 
 ## Le stelle che nessuno ha mai visto
 
