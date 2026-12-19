@@ -9,7 +9,7 @@ ref: mph-lunar-habitat-module
 image: /assets/img/posts/mph-copertina.jpg
 image_position: "center top"
 image_alt: "Locandina in stile retro “Il primo modulo abitativo sulla Luna parlerà italiano! Dentro l’MPH, la futura casa lunare degli astronauti”: un astronauta con il tricolore sulla tuta guarda un grande modulo cilindrico su ruote, con pannelli solari e un’antenna, sul suolo lunare con la Terra all’orizzonte"
-image_caption: "Illustrazione artistica del Multi-Purpose Habitation module sulla superficie lunare, vicino al polo sud, con la Terra bassa sull’orizzonte. Il modulo è raffigurato su ruote perché sarà in grado di spostarsi sulla superficie; forme e dettagli sono un’interpretazione artistica, ispirata ai concept di Thales Alenia Space, e non riproducono il progetto reale. Elaborazione digitale Redshifted."
+image_caption: "Illustrazione artistica del Multi-Purpose Habitation module sulla superficie lunare, vicino al polo sud, con la Terra bassa sull’orizzonte. Il modulo è raffigurato su ruote perché sarà in grado di spostarsi sulla superficie; forme e dettagli sono un’interpretazione artistica, ispirata ai concept di Thales Alenia Space e non riproducono il progetto reale. Elaborazione digitale Redshifted."
 ---
 
 Immaginate di svegliarvi sulla Luna, vicino al suo polo sud. Fuori, un deserto grigio senza aria, sferzato dalle radiazioni, con il Sole radente e la Terra sospesa nel cielo nero. Dentro però quel che serve: un letto, una cucina, un laboratorio e l'aria da respirare. Quella casa esisterà davvero e sarà costruita in Italia: si chiama **Multi-Purpose Habitation module**, o **MPH**!
