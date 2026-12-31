@@ -32,7 +32,7 @@ Ma la crepa è ancora più profonda, perché sono le costellazioni stesse a non 
 
 C'è poi un terzo problema: la Terra ruota su sé stessa come una trottola leggermente inclinata, e l'attrazione del Sole e della Luna sul suo rigonfiamento all'equatore fa oscillare lentamente il suo asse, che descrive un cono nello spazio. È la **precessione degli equinozi** e per compiere un giro completo l'asse impiega circa 25.780 anni.
 
-A causa di questo lento movimento, la posizione del Sole tra le stelle nel giorno dell'**equinozio di primavera** scivola lungo l'eclittica e passa in una nuova costellazione circa ogni 2150 anni. Quando i segni furono inventati, all'equinozio di primavera il Sole si trovava nella costellazione dell'Ariete; oggi si trova in quella dei Pesci. Chi nasce il 21 marzo viene quindi definito “Ariete”, ma in quel momento il Sole è davanti alle stelle dei Pesci.
+A causa di questo lento movimento, la posizione del Sole tra le stelle nel giorno dell'**equinozio di primavera** scivola lungo l'eclittica e passa in una nuova costellazione in media circa ogni 2150 anni. Quando i segni furono inventati, all'equinozio di primavera il Sole si trovava nella costellazione dell'Ariete; oggi si trova in quella dei Pesci. Chi nasce il 21 marzo viene quindi definito “Ariete”, ma in quel momento il Sole è davanti alle stelle dei Pesci.
 
 <figure class="post-fig">
 <img src="/assets/img/posts/oroscopo-schema-precessione-it.jpg" alt="Schema in due pannelli: a sinistra la Terra con l’asse di rotazione che descrive un cono in circa 25.780 anni; a destra quattro riquadri (Toro, Ariete, Pesci, Acquario) con due punti che indicano dove si trovava il Sole all’equinozio di primavera quando furono inventati i segni (Ariete) e oggi (Pesci)" loading="lazy">
@@ -43,7 +43,7 @@ Per correttezza va detto che gli astrologi occidentali si sono informati sulla p
 
 ## Quale forza dovrebbe agire su di noi?
 
-La fisica conosce quattro interazioni fondamentali e l'unica che agisce su grandi distanze tra corpi senza carica elettrica è la **gravità**. Proviamo allora a fare un conto semplice, usando i dati della NASA. Marte, nel suo momento di massima vicinanza alla Terra, si trova a circa 54,6 milioni di chilometri da noi; un medico o un'ostetrica di 70 chili, in sala parto, si trova a mezzo metro dal neonato. Facendo il calcolo con la legge di gravitazione universale di Newton, l'attrazione esercitata sul neonato dall'ostetrica risulta circa una volta e un terzo quella di Marte. In altre parole, chi ci fa nascere ci “influenza” più del pianeta rosso, che è dietro l'angolo, figuriamoci se possiamo sentire l'influenza di stelle molto più lontane!
+La fisica conosce quattro interazioni fondamentali e l'unica che agisce su grandi distanze tra corpi senza carica elettrica è la **gravità**. Proviamo allora a fare un conto semplice, usando i dati della NASA. Marte, nel suo momento di massima vicinanza alla Terra, si trova a circa 54,6 milioni di chilometri da noi; un medico o un'ostetrica di 70 chili, in sala parto, si trova a mezzo metro dal neonato. Facendo il calcolo con la legge di gravitazione universale di Newton, l'attrazione esercitata sul neonato dall'ostetrica risulta circa 1,3 volte quella di Marte. In altre parole, chi ci fa nascere ci “influenza” più del pianeta rosso, che è dietro l'angolo, figuriamoci se possiamo sentire l'influenza di stelle molto più lontane!
 
 Attenzione, molti astrologi non sostengono che l'influenza sia gravitazionale, ma che si tratti di qualcosa di diverso, non ancora conosciuto. La fisica, da sola, non può escludere una forza che nessuno ha mai definito. C'è però un modo per mettere alla prova qualunque influenza, conosciuta o sconosciuta: controllare se le previsioni funzionano.
 
@@ -78,7 +78,7 @@ Qui Redshifted. Trasmissione conclusa.
 - S. Carlson, <em>A double-blind test of astrology</em>, Nature 318, 419–425 (1985), <a href="https://doi.org/10.1038/318419a0">doi:10.1038/318419a0</a>.
 - G. Dean, I. W. Kelly, <em>Is astrology relevant to consciousness and psi?</em>, Journal of Consciousness Studies 10 (6–7), 175–198 (2003).
 - P. Hartmann, M. Reuter, H. Nyborg, <em>The relationship between date of birth and individual differences in personality and general intelligence: A large-scale study</em>, Personality and Individual Differences 40, 1349–1362 (2006).
-- J. G. Lu, X. L. Liu, H. Liao, L. Wang, <em>Disentangling stereotypes from social reality: Astrological stereotypes and discrimination in China</em>, Journal of Personality and Social Psychology (2020).
+- J. G. Lu, X. L. Liu, H. Liao, L. Wang, <em>Disentangling stereotypes from social reality: Astrological stereotypes and discrimination in China</em>, Journal of Personality and Social Psychology 119 (6), 1359–1379 (2020).
 - B. R. Forer, <em>The fallacy of personal validation: a classroom demonstration of gullibility</em>, Journal of Abnormal and Social Psychology 44, 118–123 (1949).
 
 ## Fonti e crediti

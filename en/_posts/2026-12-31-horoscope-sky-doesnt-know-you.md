@@ -32,7 +32,7 @@ But the crack runs even deeper, because it is the constellations themselves that
 
 Then there is a third problem: the Earth spins on its axis like a slightly tilted spinning top, and the pull of the Sun and the Moon on its bulge at the equator makes its axis wobble slowly, tracing a cone in space. This is the **precession of the equinoxes**, and the axis takes about 25,780 years to complete one full turn.
 
-Because of this slow motion, the position of the Sun among the stars on the day of the **March equinox** slides along the ecliptic and moves into a new constellation roughly every 2,150 years. When the signs were invented, at the March equinox the Sun was in the constellation of Aries; today it is in Pisces. Someone born on 21 March is therefore called an “Aries”, but at that moment the Sun is in front of the stars of Pisces.
+Because of this slow motion, the position of the Sun among the stars on the day of the **March equinox** slides along the ecliptic and moves into a new constellation on average roughly every 2,150 years. When the signs were invented, at the March equinox the Sun was in the constellation of Aries; today it is in Pisces. Someone born on 21 March is therefore called an “Aries”, but at that moment the Sun is in front of the stars of Pisces.
 
 <figure class="post-fig">
 <img src="/assets/img/posts/oroscopo-schema-precessione-en.jpg" alt="Two-panel diagram: on the left the Earth with its rotation axis tracing a cone in about 25,780 years; on the right four boxes (Taurus, Aries, Pisces, Aquarius) with two dots showing where the Sun lay at the March equinox when the signs were invented (Aries) and today (Pisces)" loading="lazy">
@@ -43,7 +43,7 @@ To be fair, it must be said that Western astrologers took precession into accoun
 
 ## What force is supposed to act on us?
 
-Physics knows four fundamental interactions, and the only one that acts over large distances between bodies without electric charge is **gravity**. So let us do a simple calculation, using NASA data. Mars, at its closest approach to the Earth, is about 54.6 million kilometres away from us; a 70-kilogram doctor or midwife, in the delivery room, is half a metre from the newborn baby. Doing the calculation with Newton's law of universal gravitation, the pull exerted on the baby by the midwife turns out to be about one and a third times that of Mars. In other words, whoever helps us into the world “influences” us more than the red planet, which is just round the corner: let alone the influence of stars that are far more distant!
+Physics knows four fundamental interactions, and the only one that acts over large distances between bodies without electric charge is **gravity**. So let us do a simple calculation, using NASA data. Mars, at its closest approach to the Earth, is about 54.6 million kilometres away from us; a 70-kilogram doctor or midwife, in the delivery room, is half a metre from the newborn baby. Doing the calculation with Newton's law of universal gravitation, the pull exerted on the baby by the midwife turns out to be about 1.3 times that of Mars. In other words, whoever helps us into the world “influences” us more than the red planet, which is just round the corner: let alone the influence of stars that are far more distant!
 
 Be careful, though: many astrologers do not claim that the influence is gravitational, but that it is something different, not yet known. Physics alone cannot rule out a force that nobody has ever defined. There is, however, a way to put any influence to the test, known or unknown: check whether the predictions work.
 
@@ -61,7 +61,7 @@ In 2006 a study of more than fifteen thousand people found no link between date 
 
 If the horoscope does not work, why do so many people recognise themselves in its descriptions? The answer comes from psychology, and it has a precise name: the **Forer effect**. In 1948 the psychologist Bertram Forer had his students fill in a personality test and, a week later, gave each of them a “personalised” profile, asking them to rate its accuracy on a scale from zero to five. Almost all of them gave very high marks, convinced that they had been described perfectly. Only then did Forer reveal that they had all received exactly the same text.
 
-The trick lies in vague sentences that seem to speak precisely about us but fit anyone, like one of those used by Forer: “At times you are extroverted, affable, and sociable, while at other times you are introverted, wary, and reserved”. Our brain does the rest: it remembers the predictions that came true and forgets all the others. The horoscope, after all, does not read the sky: it reads us.
+The trick lies in vague sentences that seem to speak precisely about us but fit anyone, like one of those used by Forer: “At times you are extroverted, affable, sociable, while at other times you are introverted, wary, reserved”. Our brain does the rest: it remembers the predictions that came true and forgets all the others. The horoscope, after all, does not read the sky: it reads us.
 
 ## So is it a scam?
 
@@ -78,7 +78,7 @@ This is Redshifted. Transmission ended.
 - S. Carlson, <em>A double-blind test of astrology</em>, Nature 318, 419–425 (1985), <a href="https://doi.org/10.1038/318419a0">doi:10.1038/318419a0</a>.
 - G. Dean, I. W. Kelly, <em>Is astrology relevant to consciousness and psi?</em>, Journal of Consciousness Studies 10 (6–7), 175–198 (2003).
 - P. Hartmann, M. Reuter, H. Nyborg, <em>The relationship between date of birth and individual differences in personality and general intelligence: A large-scale study</em>, Personality and Individual Differences 40, 1349–1362 (2006).
-- J. G. Lu, X. L. Liu, H. Liao, L. Wang, <em>Disentangling stereotypes from social reality: Astrological stereotypes and discrimination in China</em>, Journal of Personality and Social Psychology (2020).
+- J. G. Lu, X. L. Liu, H. Liao, L. Wang, <em>Disentangling stereotypes from social reality: Astrological stereotypes and discrimination in China</em>, Journal of Personality and Social Psychology 119 (6), 1359–1379 (2020).
 - B. R. Forer, <em>The fallacy of personal validation: a classroom demonstration of gullibility</em>, Journal of Abnormal and Social Psychology 44, 118–123 (1949).
 
 ## Sources and credits
